@@ -1,0 +1,21 @@
+# Original and unredacted datasets
+data/gold_standard_dataset.csv
+data/cleaned_reddit_comments.csv
+
+# Python-generated files
+__pycache__/
+*.pyc
+
+# Local Python environments
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Classification error reports containing original comment text
+reports/ewd_classification_errors.csv
+reports/logistic_regression_errors.csv
+reports/technology_annotation_review.csv
+
